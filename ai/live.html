@@ -4,11 +4,11 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>AI網紅製造所｜免費直播</title>
-  <meta name="description" content="AI網紅製造所免費直播課｜2026年12月7日 19:30–21:30" />
+  <meta name="description" content="AI網紅製造所免費直播課｜先報名，下一場優先通知" />
   <meta name="robots" content="noindex, nofollow, noarchive" />
   <meta name="theme-color" content="#060810" />
   <meta property="og:title" content="AI網紅製造所｜免費直播" />
-  <meta property="og:description" content="AI網紅，由你定義｜2026年12月7日 19:30–21:30" />
+  <meta property="og:description" content="AI網紅，由你定義｜先報名，下一場優先通知" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://ai.winemaenads.com/live" />
   <link rel="canonical" href="https://ai.winemaenads.com/live" />
@@ -338,70 +338,35 @@
         <div class="mark" aria-hidden="true"><img src="./live-brand-icon.png" alt="" width="640" height="640" /></div>
         <div><strong>AI網紅製造所</strong><span>AI INFLUENCER FACTORY</span></div>
       </div>
-      <div class="live-badge" id="statusBadge">預定直播</div>
+      <div class="live-badge" id="statusBadge">下一場準備中</div>
     </header>
 
     <section class="hero">
       <p class="eyebrow">免費直播課</p>
       <h1>AI網紅，<span class="gradient">由你定義</span></h1>
-      <p class="time"><time datetime="2026-12-07T19:30:00+08:00">2026/12/7（一）19:30–21:30</time></p>
-      <p class="countdown" id="countdown" aria-live="polite">距離開播計算中</p>
+      <p class="time">先報名，下一場優先通知</p>
+      <p class="countdown" id="countdown" aria-live="polite">新場次公布後，這裡會再開放進場</p>
     </section>
 
-    <section class="player-shell" aria-label="YouTube 直播播放器">
-      <div class="player">
-        <iframe
-          src="https://www.youtube-nocookie.com/embed/OQs8ZFuqRF4?rel=0&amp;modestbranding=1"
-          title="AI網紅製造所免費直播課｜12/7（一）19:30–21:30"
-          loading="eager"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          referrerpolicy="strict-origin-when-cross-origin"
-          allowfullscreen></iframe>
+    <section class="player-shell" aria-label="下一場直播尚未公布">
+      <div class="ended-thumb">
+        <img src="https://factory.winemaenads.com/assets/live/live-ended-thumb.jpg" alt="下一場直播準備中" width="1024" height="576" decoding="async" />
+        <div class="ended-caption">
+          <strong>這一頁先不播放上一場。</strong>
+          <p>12/7 回放在完課禮物頁，到 12/14（一）19:30 為止。下一場時間公布後，進場仍是這一頁。</p>
+        </div>
       </div>
     </section>
 
     <section class="below">
-      <p><strong>畫面尚未出現？</strong><br />開播前會先看到預定直播。開播後若畫面沒有自動更新，請重新整理本頁或改用 YouTube 觀看。報名信仍帶這一頁：https://ai.winemaenads.com/live</p>
+      <p><strong>想先卡位下一場？</strong><br />加入官方 LINE，或回官網留下資料。下一場時間公布後，會優先通知你。</p>
       <div class="actions">
         <a class="button" href="https://line.me/R/ti/p/@888naikw" target="_blank" rel="noopener noreferrer">官方 LINE｜@888naikw</a>
-        <a class="button" href="https://factory.winemaenads.com/#signup" target="_blank" rel="noopener noreferrer">回官網報名</a>
-        <a class="button primary" href="https://youtube.com/live/OQs8ZFuqRF4" target="_blank" rel="noopener noreferrer">改用 YouTube 觀看</a>
+        <a class="button primary" href="https://factory.winemaenads.com/#signup" target="_blank" rel="noopener noreferrer">回官網報名</a>
       </div>
     </section>
 
     <footer>© 2026 AI網紅製造所｜本頁為官方免費直播入口</footer>
   </main>
-  <script>
-    // 12/7 19:30–21:30（台北）倒數。播放器已接上這場不公開直播。
-    (() => {
-      const start = new Date("2026-12-07T19:30:00+08:00").getTime();
-      const end = new Date("2026-12-07T21:30:00+08:00").getTime();
-      const countdown = document.querySelector("#countdown");
-      const badge = document.querySelector("#statusBadge");
-
-      function render() {
-        const now = Date.now();
-        if (now >= end) {
-          badge.textContent = "直播已結束";
-          countdown.textContent = "感謝參加，回放資訊請留意確認信與官方 LINE";
-          return;
-        }
-        if (now >= start) {
-          badge.textContent = "直播進行中";
-          countdown.textContent = "現在開播，若畫面沒有自動開始請重新整理";
-          return;
-        }
-        const diff = start - now;
-        const days = Math.floor(diff / 86400000);
-        const hours = Math.floor((diff % 86400000) / 3600000);
-        const minutes = Math.floor((diff % 3600000) / 60000);
-        const seconds = Math.floor((diff % 60000) / 1000);
-        countdown.textContent = `距離開播還有 ${days} 天 ${hours} 小時 ${minutes} 分 ${seconds} 秒`;
-      }
-
-      render();
-      window.setInterval(render, 1000);
-    })();
-  </script>
 </body>
 </html>
